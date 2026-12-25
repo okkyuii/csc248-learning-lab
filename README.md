@@ -1,10 +1,4 @@
-<div align="center">
-
-<img src="branding/header.svg" width="780" alt="CSC248 Learning lab.">
-
 # CSC248 Learning Lab
-
-</div>
 
 A personal study project for CSC248, focused on an interactive Week 11 learning guide.
 
